@@ -1,0 +1,21 @@
+# Build
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+
+# Testes
+TestResults/
+*.trx
+coverage*.xml
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store

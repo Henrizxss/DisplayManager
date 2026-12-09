@@ -1,0 +1,64 @@
+<!-- Tema escuro: pretos profundos com o vermelho do olho e o lilás do cabelo como destaques. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="AccentColor">#FFE8364F</Color>
+    <Color x:Key="Accent2Color">#FFB9A6F0</Color>
+    <Color x:Key="TitleBarColor">#FF060608</Color>
+    <Color x:Key="TitleBarTextColor">#FFEDEAF5</Color>
+
+    <LinearGradientBrush x:Key="AppBackground" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FF060608" Offset="0"/>
+        <GradientStop Color="#FF020203" Offset="0.55"/>
+        <GradientStop Color="#FF0A0610" Offset="1"/>
+    </LinearGradientBrush>
+    <RadialGradientBrush x:Key="GlowBrush">
+        <GradientStop Color="#55E8364F" Offset="0"/>
+        <GradientStop Color="#00E8364F" Offset="1"/>
+    </RadialGradientBrush>
+    <RadialGradientBrush x:Key="GlowBrush2">
+        <GradientStop Color="#40A88BF2" Offset="0"/>
+        <GradientStop Color="#00A88BF2" Offset="1"/>
+    </RadialGradientBrush>
+
+    <LinearGradientBrush x:Key="Surface" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#F2131318" Offset="0"/>
+        <GradientStop Color="#F20D0D11" Offset="1"/>
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="SurfaceAlt" Color="#FF17171D"/>
+    <SolidColorBrush x:Key="SurfaceHover" Color="#FF202029"/>
+    <SolidColorBrush x:Key="InputBackground" Color="#FF0B0B0F"/>
+    <SolidColorBrush x:Key="CardBorder" Color="#FF24232C"/>
+    <SolidColorBrush x:Key="ControlBorder" Color="#FF2E2C38"/>
+    <SolidColorBrush x:Key="ScrollThumb" Color="#FF3A3746"/>
+
+    <SolidColorBrush x:Key="PrimaryText" Color="#FFF3F1F8"/>
+    <SolidColorBrush x:Key="SecondaryText" Color="#FF9792A8"/>
+    <SolidColorBrush x:Key="AccentText" Color="#FFFFFFFF"/>
+
+    <SolidColorBrush x:Key="Accent" Color="#FFE8364F"/>
+    <SolidColorBrush x:Key="Accent2" Color="#FFB9A6F0"/>
+    <SolidColorBrush x:Key="AccentSoft" Color="#26E8364F"/>
+    <LinearGradientBrush x:Key="AccentGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FFE8364F" Offset="0"/>
+        <GradientStop Color="#FFB0306E" Offset="0.5"/>
+        <GradientStop Color="#FF8F6BE0" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="TitleGradient" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#FFFFFFFF" Offset="0"/>
+        <GradientStop Color="#FFD9CCFF" Offset="0.55"/>
+        <GradientStop Color="#FFFF7A8E" Offset="1"/>
+    </LinearGradientBrush>
+    <LinearGradientBrush x:Key="DividerGradient" StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#00E8364F" Offset="0"/>
+        <GradientStop Color="#FFE8364F" Offset="0.15"/>
+        <GradientStop Color="#FFB9A6F0" Offset="0.6"/>
+        <GradientStop Color="#00B9A6F0" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="SuccessBackground" Color="#1F34D399"/>
+    <SolidColorBrush x:Key="SuccessText" Color="#FF6EE7B7"/>
+    <SolidColorBrush x:Key="NeutralBackground" Color="#FF1E1D25"/>
+    <SolidColorBrush x:Key="NeutralText" Color="#FF8E89A0"/>
+    <SolidColorBrush x:Key="WarningBackground" Color="#26E8364F"/>
+    <SolidColorBrush x:Key="WarningText" Color="#FFFF8A9B"/>
+</ResourceDictionary>
