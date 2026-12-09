@@ -2,6 +2,15 @@
 
 Aplicativo Windows para detectar monitores, salvar perfis de uso e alternar configurações de exibição.
 
+## Download e instalação
+
+1. Baixe o arquivo `DisplayManager-Setup-<versão>.msi` em [Releases](https://github.com/Henrizxss/DisplayManager/releases/latest).
+2. Dê dois cliques no arquivo e siga o assistente. O Windows pede permissão de administrador.
+3. Se o SmartScreen avisar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**
+   (o instalador não tem assinatura digital).
+
+Não é preciso instalar o .NET. Para desinstalar, use **Configurações → Aplicativos → Aplicativos instalados**.
+
 ## Estado atual — 1.0.0
 
 - [x] Estrutura WPF + MVVM
@@ -84,3 +93,11 @@ A descoberta utiliza `QueryDisplayConfig(QDC_ALL_PATHS)` e `DisplayConfigGetDevi
 Os perfis usam os caminhos de dispositivo como identificadores e registram estado, tela principal, resolução, frequência e posição. Telas desativadas no momento da criação entram no perfil desligadas e sem modo; ao ligá-las, o Windows escolhe o modo recomendado, a menos que largura/altura/Hz sejam preenchidos.
 
 Os testes unitários usam arquivos temporários e não consultam nem alteram telas. O projeto `DisplayManager.IntegrationTests` consulta a configuração real e valida topologias com `SDC_VALIDATE`, sem aplicá-las.
+
+## Licença
+
+Copyright (c) 2026 Henri Alves. Todos os direitos reservados.
+
+Você pode baixar, instalar e usar o Display Manager gratuitamente e ler o código-fonte.
+Não é permitido copiar, modificar, redistribuir ou criar aplicativos derivados deste código sem autorização.
+Veja os termos completos em [LICENSE](LICENSE).

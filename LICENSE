@@ -1,0 +1,60 @@
+Licença de Uso do Display Manager
+Copyright (c) 2026 Henri Alves. Todos os direitos reservados.
+
+Este software, incluindo o código-fonte, os binários, o instalador, as imagens
+e a documentação (o "Software"), é de propriedade de Henri Alves (o "Autor").
+O código-fonte está disponível publicamente apenas para consulta. Ele NÃO é
+software livre nem de código aberto.
+
+1. O QUE VOCÊ PODE FAZER
+
+   a) Baixar, instalar e usar o Software gratuitamente, para fins pessoais ou
+      profissionais, a partir das versões oficiais publicadas pelo Autor.
+   b) Ler o código-fonte para estudo, conferência de segurança ou para
+      entender como o Software funciona.
+   c) Compilar o código-fonte sem modificações apenas para uso próprio no seu
+      computador.
+   d) Enviar sugestões, relatos de problemas e pull requests ao repositório
+      oficial. Ao enviar uma contribuição, você concede ao Autor o direito de
+      usá-la, modificá-la e distribuí-la como parte do Software.
+
+2. O QUE VOCÊ NÃO PODE FAZER SEM AUTORIZAÇÃO POR ESCRITO DO AUTOR
+
+   a) Copiar, reproduzir ou reutilizar o código-fonte, no todo ou em parte,
+      em outros projetos.
+   b) Modificar o Software ou criar obras derivadas dele, incluindo outros
+      aplicativos baseados no seu código, estrutura ou funcionamento interno.
+   c) Distribuir, publicar, vender, alugar, sublicenciar ou disponibilizar o
+      Software, o instalador ou versões modificadas por qualquer meio. Para
+      compartilhar o Software, indique o link do repositório oficial.
+   d) Remover ou alterar avisos de direitos autorais ou desta licença.
+   e) Usar o nome "Display Manager", o mascote, o ícone ou outras imagens
+      do Software em outros produtos.
+
+   O recurso de fork do GitHub é permitido apenas na medida exigida pelos
+   Termos de Serviço do GitHub. Ele não concede nenhum dos direitos
+   proibidos acima.
+
+3. ISENÇÃO DE GARANTIA
+
+   O Software é fornecido "NO ESTADO EM QUE SE ENCONTRA", sem garantias de
+   qualquer tipo, expressas ou implícitas. O Software altera configurações de
+   vídeo do Windows. Em nenhuma hipótese o Autor será responsável por danos,
+   perdas de dados ou outros prejuízos decorrentes do uso ou da
+   impossibilidade de uso do Software.
+
+4. ENCERRAMENTO
+
+   Esta licença termina automaticamente se você descumprir qualquer um dos
+   seus termos. Nesse caso, você deve deixar de usar o Software e apagar as
+   cópias que possuir.
+
+Para pedidos de autorização, abra uma issue no repositório oficial:
+https://github.com/Henrizxss/DisplayManager
+
+-------------------------------------------------------------------------------
+English summary (the Portuguese text above prevails):
+Copyright (c) 2026 Henri Alves. All rights reserved. You may download, install
+and use the official releases free of charge and read the source code. You may
+not copy, modify, redistribute or create derivative works from this software
+without prior written permission. Provided "as is", without warranty.
